@@ -1,0 +1,11 @@
+# 本地角色部件比对 · CharCompare
+# 依赖（PyTorch 需单独用 CUDA 源安装，见 README 或 start.bat）
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pillow>=10.4
+numpy>=1.26
+scikit-image>=0.24
+transformers==4.51.3
+accelerate>=0.34
+safetensors>=0.4

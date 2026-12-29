@@ -1,0 +1,153 @@
+{
+ "formulas": {
+  "design_part_A": 0.7387,
+  "design_part_B": 0.3813,
+  "trace_part_A": 0.5936,
+  "trace_part_A_struct": 0.5476,
+  "composite_A": 0.7068,
+  "composite_A_struct": 0.6729,
+  "design_full_A": 0.86,
+  "verdicts": [
+   "高度相似",
+   "部分重合"
+  ],
+  "verdicts_low": [
+   "低度相似",
+   "不像同一张画"
+  ],
+  "verdicts_edge": [
+   "高度相似",
+   "疑似描图"
+  ],
+  "box_quality": [
+   [
+    0.48,
+    "检出低 0.31 · 框太小 0.3%"
+   ],
+   [
+    0.54,
+    "检出偏低 0.42 · 框太小 0.0%"
+   ],
+   [
+    1.0,
+    ""
+   ],
+   [
+    0.68,
+    "两侧框差 4 倍 · 框偏松 40%"
+   ],
+   [
+    0.48,
+    "检出低 0.20 · 框太小 0.0%"
+   ]
+  ],
+  "schema_version": 2
+ },
+ "fixtures": {
+  "reg_custom": {
+   "design": 0.8072,
+   "design_parts": 0.7244,
+   "design_verdict": "高度相似",
+   "trace": 0.6479,
+   "trace_parts": 0.661,
+   "trace_verdict": "部分重合",
+   "design_ci": [
+    0.7836,
+    0.8261
+   ],
+   "trace_ci": [
+    0.6075,
+    0.6694
+   ],
+   "design_sum_matches": true,
+   "trace_sum_matches": true,
+   "breakdown_parts": 7,
+   "excluded": 1,
+   "idempotent": true
+  },
+  "reg_judge": {
+   "design": 0.7111,
+   "design_parts": 0.5121,
+   "design_verdict": "中度相似（3 个部件未检出，见卡片说明）",
+   "trace": 0.5601,
+   "trace_parts": 0.5493,
+   "trace_verdict": "低度重合",
+   "design_ci": [
+    0.6698,
+    0.7443
+   ],
+   "trace_ci": [
+    0.4938,
+    0.6043
+   ],
+   "design_sum_matches": true,
+   "trace_sum_matches": true,
+   "breakdown_parts": 6,
+   "excluded": 3,
+   "idempotent": true
+  },
+  "reg_legacy_scan": {
+   "design": 0.7001,
+   "design_parts": 0.6795,
+   "design_verdict": "中度相似",
+   "trace": 0.4793,
+   "trace_parts": 0.3154,
+   "trace_verdict": "低度重合",
+   "design_ci": [
+    0.6803,
+    0.7294
+   ],
+   "trace_ci": [
+    0.4721,
+    0.4899
+   ],
+   "design_sum_matches": true,
+   "trace_sum_matches": true,
+   "breakdown_parts": 2,
+   "excluded": 6,
+   "idempotent": true
+  },
+  "reg_listed": {
+   "design": 0.7835,
+   "design_parts": 0.6652,
+   "design_verdict": "高度相似（6 个部件未检出，见卡片说明）",
+   "trace": 0.6257,
+   "trace_parts": 0.6116,
+   "trace_verdict": "部分重合",
+   "design_ci": [
+    0.7305,
+    0.8178
+   ],
+   "trace_ci": [
+    0.5946,
+    0.6588
+   ],
+   "design_sum_matches": true,
+   "trace_sum_matches": true,
+   "breakdown_parts": 6,
+   "excluded": 6,
+   "idempotent": true
+  },
+  "reg_manual": {
+   "design": 0.664,
+   "design_parts": 0.3664,
+   "design_verdict": "中度相似",
+   "trace": 0.6042,
+   "trace_parts": 0.5639,
+   "trace_verdict": "部分重合",
+   "design_ci": [
+    0.664,
+    0.664
+   ],
+   "trace_ci": [
+    0.6042,
+    0.6042
+   ],
+   "design_sum_matches": true,
+   "trace_sum_matches": true,
+   "breakdown_parts": 1,
+   "excluded": 0,
+   "idempotent": true
+  }
+ }
+}

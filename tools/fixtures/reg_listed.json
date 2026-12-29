@@ -1,0 +1,695 @@
+{
+ "id": "9576a7c968b8",
+ "created_at": "2026-12-29 19:17:58",
+ "overall": {
+  "similarity": 0.6874,
+  "score": 0.6466,
+  "coverage": 0.5,
+  "unsure": 1,
+  "missing": 6,
+  "matched": 6,
+  "one_side": 3,
+  "verdict": "中度相似（6 个部件未检出，见卡片说明）"
+ },
+ "full": {
+  "cos": 0.6372,
+  "patch": 0.8386,
+  "color": 0.8861,
+  "hash": 0.625,
+  "ssim": null
+ },
+ "groups": {
+  "unique": {
+   "score": 0.6466,
+   "detected": 6,
+   "total": 12
+  },
+  "common": {
+   "score": null,
+   "detected": 0,
+   "total": 0
+  }
+ },
+ "features": [
+  {
+   "name": "深蓝色的长发",
+   "prompt": "deep blue hair | blue hair | curly hair",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.6736082434654236,
+    "box": [
+     38.0,
+     40.8,
+     786.2,
+     922.7
+    ],
+    "area_ratio": 0.369,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.35230472683906555,
+    "box": [
+     446.2,
+     65.2,
+     893.5,
+     638.9
+    ],
+    "area_ratio": 0.416,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.8777,
+    "shape_cos": 0.7139,
+    "patch": 0.8768,
+    "color": 0.8146,
+    "color_hex": {
+     "a": "#302f52",
+     "b": "#f1efee",
+     "de": 68.7
+    },
+    "shape": 0.7079,
+    "ssim": null,
+    "hash": 0.5625,
+    "stability": {
+     "mean": 0.8768,
+     "std": 0.0013,
+     "samples": [
+      0.8777,
+      0.8777,
+      0.8749
+     ]
+    }
+   },
+   "composite": 0.7686,
+   "status": "match",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "白色的蕾丝发饰",
+   "prompt": "white lace hair accessory | white lace",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.44663912057876587,
+    "box": [
+     343.4,
+     31.9,
+     418.6,
+     272.1
+    ],
+    "area_ratio": 0.058,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.2974124848842621,
+    "box": [
+     706.4,
+     57.7,
+     315.4,
+     247.1
+    ],
+    "area_ratio": 0.057,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.8659,
+    "shape_cos": 0.6491,
+    "patch": 0.9153,
+    "color": 0.8206,
+    "color_hex": {
+     "a": "#57669b",
+     "b": "#35518d",
+     "de": 8.4
+    },
+    "shape": 0.7686,
+    "ssim": null,
+    "hash": 0.7031,
+    "stability": {
+     "mean": 0.8675,
+     "std": 0.004,
+     "samples": [
+      0.8637,
+      0.8659,
+      0.873
+     ]
+    }
+   },
+   "composite": 0.6591,
+   "status": "unsure",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "深蓝色的连衣裙",
+   "prompt": "deep blue dress | dark blue dress | blue dress",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "整图框（61%）拿不准，分上/中/下三段重检后取到占 10% 的框",
+   "a": {
+    "detected": true,
+    "score": 0.3564775884151459,
+    "box": [
+     358.5,
+     372.1,
+     493.3,
+     408.3
+    ],
+    "area_ratio": 0.102,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.5417217016220093,
+    "box": [
+     420.4,
+     153.6,
+     740.0,
+     768.4
+    ],
+    "area_ratio": 0.414,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.7314,
+    "shape_cos": 0.6764,
+    "patch": 0.8467,
+    "color": 0.8416,
+    "color_hex": {
+     "a": "#2f2e4d",
+     "b": "#f0edeb",
+     "de": 69.2
+    },
+    "shape": 0.7945,
+    "ssim": null,
+    "hash": 0.6406,
+    "stability": {
+     "mean": 0.7337,
+     "std": 0.0039,
+     "samples": [
+      0.7305,
+      0.7314,
+      0.7392
+     ]
+    }
+   },
+   "composite": 0.7364,
+   "status": "partial",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "蓝色的鱼尾",
+   "prompt": "blue fish tail | whale fish pattern on tail | blue tail",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.6402974724769592,
+    "box": [
+     797.0,
+     906.4,
+     249.5,
+     453.8
+    ],
+    "area_ratio": 0.058,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.731318473815918,
+    "box": [
+     63.0,
+     480.0,
+     617.0,
+     442.0
+    ],
+    "area_ratio": 0.199,
+    "mask_ratio": 0.042
+   },
+   "metrics": {
+    "cos": 0.6303,
+    "shape_cos": 0.7834,
+    "patch": 0.727,
+    "color": 0.4336,
+    "color_hex": {
+     "a": "#3c3d68",
+     "b": "#5086b0",
+     "de": 28.0
+    },
+    "shape": 0.4474,
+    "ssim": null,
+    "hash": 0.5,
+    "stability": {
+     "mean": 0.5954,
+     "std": 0.0366,
+     "samples": [
+      0.6111,
+      0.6303,
+      0.5449
+     ]
+    }
+   },
+   "composite": 0.6411,
+   "status": "partial",
+   "auto": false,
+   "weight_eff": 1.35,
+   "weight_note": "小众部位 +35%"
+  },
+  {
+   "name": "白色的短裙",
+   "prompt": "white skirt | light blue skirt",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "框太大：图 A 的框占了画面 46%（>45%），等于框住了整个人/大半张图，「白色的短裙」没被单独框出来，本次不计入",
+   "a": {
+    "detected": true,
+    "score": 0.38240331411361694,
+    "box": [
+     34.5,
+     643.2,
+     894.9,
+     1016.6
+    ],
+    "area_ratio": 0.462,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.38597625494003296,
+    "box": [
+     419.2,
+     408.9,
+     731.1,
+     507.9
+    ],
+    "area_ratio": 0.27,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.6687,
+    "shape_cos": null,
+    "patch": 0.8089,
+    "color": 0.7267,
+    "color_hex": {
+     "a": "#313054",
+     "b": "#f0edec",
+     "de": 67.8
+    },
+    "shape": 0.7486,
+    "ssim": null,
+    "hash": 0.6875,
+    "stability": {
+     "mean": 0.6569,
+     "std": 0.0169,
+     "samples": [
+      0.6689,
+      0.6687,
+      0.633
+     ]
+    }
+   },
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "gate": true,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "金色的装饰物",
+   "prompt": "gold decorations | gold decoration | silver decoration",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "标签错位：检测框占画面 93%，超出「金色的装饰物」合理范围（≤60%），分上/中/下三段重检也没找到合理的框，本次不计入",
+   "a": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "b": {
+    "detected": true,
+    "score": 0.3372291624546051,
+    "box": [
+     574.9,
+     656.0,
+     33.0,
+     28.1
+    ],
+    "area_ratio": 0.001,
+    "mask_ratio": null
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "金色的纽扣",
+   "prompt": "gold buttons",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "框太小：图 A 的框只占画面 0.00%（<0.15%），只有几十个像素，量不出是不是同一个东西，本次不计入",
+   "a": {
+    "detected": true,
+    "score": 0.3280062973499298,
+    "box": [
+     652.0,
+     578.6,
+     14.5,
+     18.9
+    ],
+    "area_ratio": 0.0,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.3403010666370392,
+    "box": [
+     833.6,
+     495.2,
+     20.9,
+     43.8
+    ],
+    "area_ratio": 0.001,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.4533,
+    "shape_cos": null,
+    "patch": 0.6339,
+    "color": 0.4671,
+    "color_hex": {
+     "a": "#c49785",
+     "b": "#efeded",
+     "de": 24.9
+    },
+    "shape": 0.6627,
+    "ssim": null,
+    "hash": 0.5156,
+    "stability": {
+     "mean": 0.4597,
+     "std": 0.0051,
+     "samples": [
+      0.4599,
+      0.4533,
+      0.4657
+     ]
+    }
+   },
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "gate": true,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "白色的围裙",
+   "prompt": "white apron",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.4353766441345215,
+    "box": [
+     428.6,
+     374.1,
+     361.8,
+     790.8
+    ],
+    "area_ratio": 0.145,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.4191487431526184,
+    "box": [
+     598.8,
+     405.2,
+     485.7,
+     436.9
+    ],
+    "area_ratio": 0.155,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.6861,
+    "shape_cos": null,
+    "patch": 0.7988,
+    "color": 0.8013,
+    "color_hex": {
+     "a": "#f7f3f7",
+     "b": "#f2efed",
+     "de": 3.4
+    },
+    "shape": 0.6536,
+    "ssim": null,
+    "hash": 0.5469,
+    "stability": {
+     "mean": 0.6876,
+     "std": 0.0067,
+     "samples": [
+      0.6803,
+      0.6861,
+      0.6964
+     ]
+    }
+   },
+   "composite": 0.6923,
+   "status": "partial",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "小鲸鱼图案",
+   "prompt": "whale fish pattern | whale pattern",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "与「蓝色的鱼尾」框到同一处（A、B 两边的框都重叠），同一块东西不重复量，本次不计入",
+   "a": {
+    "detected": true,
+    "score": 0.35018518567085266,
+    "box": [
+     798.0,
+     907.2,
+     248.1,
+     453.9
+    ],
+    "area_ratio": 0.057,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.3987997770309448,
+    "box": [
+     63.0,
+     480.0,
+     617.0,
+     442.0
+    ],
+    "area_ratio": 0.199,
+    "mask_ratio": 0.042
+   },
+   "metrics": {
+    "cos": 0.5757,
+    "shape_cos": 0.8001,
+    "patch": 0.7009,
+    "color": 0.4388,
+    "color_hex": {
+     "a": "#3c3d68",
+     "b": "#5086b0",
+     "de": 28.0
+    },
+    "shape": 0.4568,
+    "ssim": null,
+    "hash": 0.4844,
+    "stability": {
+     "mean": 0.5743,
+     "std": 0.0108,
+     "samples": [
+      0.5605,
+      0.5757,
+      0.5867
+     ]
+    }
+   },
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "gate": true,
+   "weight_eff": 1.35,
+   "weight_note": "小众部位 +35%"
+  },
+  {
+   "name": "黑色的女仆鞋",
+   "prompt": "black maid shoes | white maid shoes",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.686272144317627,
+    "box": [
+     397.4,
+     1653.4,
+     95.2,
+     166.7
+    ],
+    "area_ratio": 0.008,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.3325254023075104,
+    "box": [
+     1077.6,
+     736.3,
+     60.5,
+     60.2
+    ],
+    "area_ratio": 0.003,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.3232,
+    "shape_cos": null,
+    "patch": 0.7073,
+    "color": 0.5241,
+    "color_hex": {
+     "a": "#2e2c52",
+     "b": "#344d6c",
+     "de": 13.5
+    },
+    "shape": 0.6801,
+    "ssim": null,
+    "hash": 0.4844,
+    "stability": {
+     "mean": 0.3339,
+     "std": 0.016,
+     "samples": [
+      0.3219,
+      0.3232,
+      0.3566
+     ]
+    }
+   },
+   "composite": 0.3841,
+   "status": "diff",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "蓝色的帽子",
+   "prompt": "blue hat",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "标签错位：检测框占画面 93%，超出「蓝色的帽子」合理范围（≤60%），分上/中/下三段重检也没找到合理的框，本次不计入",
+   "a": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "b": {
+    "detected": true,
+    "score": 0.36913585662841797,
+    "box": [
+     420.5,
+     59.3,
+     919.6,
+     862.2
+    ],
+    "area_ratio": 0.577,
+    "mask_ratio": null
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "白色的内衣",
+   "prompt": "white blouse",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "标签错位：检测框占画面 87%，超出「白色的内衣」合理范围（≤60%），分上/中/下三段重检也没找到合理的框，本次不计入",
+   "a": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "b": {
+    "detected": true,
+    "score": 0.3750929832458496,
+    "box": [
+     421.4,
+     151.8,
+     744.2,
+     768.8
+    ],
+    "area_ratio": 0.417,
+    "mask_ratio": null
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  }
+ ],
+ "meta": {
+  "device": "cuda",
+  "detector": "IDEA-Research/grounding-dino-base",
+  "embedder": "facebook/dinov2-base",
+  "elapsed_ms": 79517,
+  "candidates": 2,
+  "mode": "scan",
+  "struct_metric": false,
+  "tight": true,
+  "vlm": {
+   "model": "qwen2.5vl:3b",
+   "listed": 12,
+   "rounds": 3,
+   "raw_sizes": [
+    11,
+    13,
+    16
+   ],
+   "error": ""
+  }
+ }
+}

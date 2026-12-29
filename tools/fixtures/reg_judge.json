@@ -1,0 +1,541 @@
+{
+ "id": "a2b2693b1359",
+ "created_at": "2026-12-29 19:39:13",
+ "overall": {
+  "similarity": 0.5935,
+  "score": 0.5137,
+  "coverage": 0.6667,
+  "unsure": 0,
+  "missing": 3,
+  "matched": 6,
+  "one_side": 2,
+  "verdict": "低度相似（3 个部件未检出，见卡片说明）"
+ },
+ "full": {
+  "cos": 0.569,
+  "patch": 0.8653,
+  "color": 0.8221,
+  "hash": 0.625,
+  "ssim": null
+ },
+ "groups": {
+  "unique": {
+   "score": 0.5137,
+   "detected": 6,
+   "total": 9
+  },
+  "common": {
+   "score": null,
+   "detected": 0,
+   "total": 0
+  }
+ },
+ "features": [
+  {
+   "name": "头发",
+   "prompt": "hair | yellow hair accessory | hair accessory | red hair | short hair",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.6402106285095215,
+    "box": [
+     155.0,
+     237.9,
+     203.5,
+     150.7
+    ],
+    "area_ratio": 0.064,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.6226741075515747,
+    "box": [
+     120.3,
+     26.9,
+     168.1,
+     176.2
+    ],
+    "area_ratio": 0.086,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.4643,
+    "shape_cos": null,
+    "patch": 0.7596,
+    "color": 0.504,
+    "color_hex": {
+     "a": "#050303",
+     "b": "#af082e",
+     "de": 36.2
+    },
+    "shape": 0.8175,
+    "ssim": null,
+    "hash": 0.5469,
+    "stability": {
+     "mean": 0.4646,
+     "std": 0.0016,
+     "samples": [
+      0.4667,
+      0.4643,
+      0.4628
+     ]
+    }
+   },
+   "composite": 0.557,
+   "status": "diff",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "黄色的背心",
+   "prompt": "yellow vest | yellow tank top",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.4855976998806,
+    "box": [
+     110.8,
+     359.4,
+     290.6,
+     293.9
+    ],
+    "area_ratio": 0.179,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.37812337279319763,
+    "box": [
+     104.7,
+     210.3,
+     196.2,
+     225.6
+    ],
+    "area_ratio": 0.128,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.5284,
+    "shape_cos": null,
+    "patch": 0.7,
+    "color": 0.5465,
+    "color_hex": {
+     "a": "#d2a293",
+     "b": "#fbfbfa",
+     "de": 25.2
+    },
+    "shape": 0.8018,
+    "ssim": null,
+    "hash": 0.4844,
+    "stability": {
+     "mean": 0.5252,
+     "std": 0.0024,
+     "samples": [
+      0.5224,
+      0.5284,
+      0.5247
+     ]
+    }
+   },
+   "composite": 0.5776,
+   "status": "diff",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "黄色的上衣",
+   "prompt": "yellow shirt | shirt",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.32783129811286926,
+    "box": [
+     144.0,
+     498.0,
+     222.0,
+     90.0
+    ],
+    "area_ratio": 0.042,
+    "mask_ratio": 0.028
+   },
+   "b": {
+    "detected": true,
+    "score": 0.4577825963497162,
+    "box": [
+     119.0,
+     208.3,
+     124.3,
+     180.4
+    ],
+    "area_ratio": 0.065,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.3546,
+    "shape_cos": null,
+    "patch": 0.544,
+    "color": 0.0103,
+    "color_hex": {
+     "a": "#296d2f",
+     "b": "#fbfbfa",
+     "de": 50.8
+    },
+    "shape": 0.5095,
+    "ssim": null,
+    "hash": 0.5,
+    "stability": {
+     "mean": 0.3392,
+     "std": 0.0217,
+     "samples": [
+      0.3545,
+      0.3546,
+      0.3085
+     ]
+    }
+   },
+   "composite": 0.3301,
+   "status": "diff",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "绿色的短裤",
+   "prompt": "green shorts",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "标签错位：检测框占画面 89%，超出「绿色的短裤」合理范围（≤50%），分上/中/下三段重检也没找到合理的框，本次不计入",
+   "a": {
+    "detected": true,
+    "score": 0.4761543869972229,
+    "box": [
+     7.7,
+     542.1,
+     492.9,
+     213.4
+    ],
+    "area_ratio": 0.221,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "绿色的叶子图案",
+   "prompt": "green leaf pattern | yellow leaf pattern | leaf on tail | leaf pattern",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.5162846446037292,
+    "box": [
+     110.1,
+     358.5,
+     291.2,
+     293.4
+    ],
+    "area_ratio": 0.179,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.3681183159351349,
+    "box": [
+     86.1,
+     558.2,
+     214.1,
+     199.2
+    ],
+    "area_ratio": 0.123,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.7119,
+    "shape_cos": 0.6521,
+    "patch": 0.8118,
+    "color": 0.3469,
+    "color_hex": {
+     "a": "#d2a293",
+     "b": "#f9b403",
+     "de": 26.2
+    },
+    "shape": 0.7379,
+    "ssim": null,
+    "hash": 0.6406,
+    "stability": {
+     "mean": 0.7056,
+     "std": 0.0106,
+     "samples": [
+      0.7142,
+      0.7119,
+      0.6907
+     ]
+    }
+   },
+   "composite": 0.6738,
+   "status": "partial",
+   "auto": false,
+   "weight_eff": 1.35,
+   "weight_note": "小众部位 +35%"
+  },
+  {
+   "name": "腰带",
+   "prompt": "waistband | yellow waistband | yellow belt",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "与「黄色的背心」框到同一处（A、B 两边的框都重叠），同一块东西不重复量，本次不计入",
+   "a": {
+    "detected": true,
+    "score": 0.37224268913269043,
+    "box": [
+     111.2,
+     360.0,
+     289.1,
+     291.7
+    ],
+    "area_ratio": 0.177,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.29934850335121155,
+    "box": [
+     106.7,
+     208.9,
+     192.7,
+     226.6
+    ],
+    "area_ratio": 0.126,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.4796,
+    "shape_cos": null,
+    "patch": 0.6646,
+    "color": 0.5375,
+    "color_hex": {
+     "a": "#d2a293",
+     "b": "#fbfbfa",
+     "de": 25.2
+    },
+    "shape": 0.8038,
+    "ssim": null,
+    "hash": 0.4531,
+    "stability": {
+     "mean": 0.4818,
+     "std": 0.0031,
+     "samples": [
+      0.4797,
+      0.4796,
+      0.4861
+     ]
+    }
+   },
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "gate": true,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "绿色的尾巴",
+   "prompt": "green tail",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "标签错位：检测框占画面 89%，超出「绿色的尾巴」合理范围（≤50%），分上/中/下三段重检也没找到合理的框，本次不计入",
+   "a": {
+    "detected": true,
+    "score": 0.5286440253257751,
+    "box": [
+     5.8,
+     542.3,
+     495.2,
+     213.5
+    ],
+    "area_ratio": 0.222,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "missing",
+   "auto": false,
+   "weight_eff": 1.35,
+   "weight_note": "小众部位 +35%"
+  },
+  {
+   "name": "肌肉",
+   "prompt": "muscle",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.3118320405483246,
+    "box": [
+     188.3,
+     390.2,
+     137.8,
+     112.3
+    ],
+    "area_ratio": 0.032,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.31725260615348816,
+    "box": [
+     149.5,
+     220.0,
+     74.7,
+     214.3
+    ],
+    "area_ratio": 0.046,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.4838,
+    "shape_cos": null,
+    "patch": 0.6832,
+    "color": 0.6452,
+    "color_hex": {
+     "a": null,
+     "b": null,
+     "de": null
+    },
+    "shape": 0.0,
+    "ssim": null,
+    "hash": 0.4375,
+    "stability": {
+     "mean": 0.4832,
+     "std": 0.0009,
+     "samples": [
+      0.482,
+      0.4838,
+      0.484
+     ]
+    }
+   },
+   "composite": 0.4018,
+   "status": "diff",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  },
+  {
+   "name": "黄色果实装饰",
+   "prompt": "yellow fruit accessory",
+   "weight": 1.0,
+   "unique": true,
+   "note": "模型自列清单",
+   "reject": "",
+   "a": {
+    "detected": true,
+    "score": 0.3257671594619751,
+    "box": [
+     195.9,
+     174.5,
+     120.8,
+     74.5
+    ],
+    "area_ratio": 0.019,
+    "mask_ratio": null
+   },
+   "b": {
+    "detected": true,
+    "score": 0.37363359332084656,
+    "box": [
+     220.0,
+     16.8,
+     49.8,
+     53.3
+    ],
+    "area_ratio": 0.008,
+    "mask_ratio": null
+   },
+   "metrics": {
+    "cos": 0.5653,
+    "shape_cos": null,
+    "patch": 0.8629,
+    "color": 0.2045,
+    "color_hex": {
+     "a": "#faef09",
+     "b": "#f4b20a",
+     "de": 19.1
+    },
+    "shape": 0.5853,
+    "ssim": null,
+    "hash": 0.4688,
+    "stability": {
+     "mean": 0.5584,
+     "std": 0.0049,
+     "samples": [
+      0.5552,
+      0.5653,
+      0.5546
+     ]
+    }
+   },
+   "composite": 0.4858,
+   "status": "diff",
+   "auto": false,
+   "weight_eff": 1.0,
+   "weight_note": ""
+  }
+ ],
+ "meta": {
+  "device": "cuda",
+  "detector": "IDEA-Research/grounding-dino-base",
+  "embedder": "facebook/dinov2-base",
+  "elapsed_ms": 51932,
+  "candidates": 2,
+  "mode": "scan",
+  "struct_metric": false,
+  "tight": true,
+  "vlm": {
+   "model": "qwen2.5vl:3b",
+   "listed": 9,
+   "rounds": 3,
+   "raw_sizes": [
+    9,
+    12,
+    7
+   ],
+   "error": ""
+  }
+ }
+}

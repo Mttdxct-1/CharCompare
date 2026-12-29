@@ -1,0 +1,47 @@
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 模型权重与缓存（体积大 / 各自有独立许可证，不入库）----
+models/
+*.bin
+*.pt
+*.pth
+*.gguf
+*.safetensors
+*.onnx
+*.ckpt
+hf/
+.cache/
+HF_HOME/
+
+# ---- 运行期数据：上传图、裁图、结果、报告、日志 ----
+data/
+output/
+tmp/
+*.log
+uvicorn.out.log
+uvicorn.err.log
+
+# ---- 本地配置与密钥 ----
+config.local.yaml
+config.local.json
+.env
+.env.*
+*.key
+*.pem
+
+# ---- 临时脚本 / 系统文件 ----
+tmp_*.py
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 截图与第三方素材（含他人版权作品，不入库）----
+docs/

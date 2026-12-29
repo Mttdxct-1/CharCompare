@@ -1,0 +1,454 @@
+{
+ "id": "5239a7eae4ab",
+ "created_at": "2026-12-28 22:26:59",
+ "overall": {
+  "similarity": 0.6664,
+  "score": 0.7042,
+  "coverage": 0.8067,
+  "unsure": 0,
+  "missing": 6,
+  "verdict": "中度相似",
+  "matched": 2,
+  "one_side": 6,
+  "one_side_a": 3,
+  "one_side_b": 3,
+  "one_side_ratio": 0.9111,
+  "parts_a": 14,
+  "parts_b": 16
+ },
+ "full": {
+  "cos": 0.6818,
+  "patch": 0.7962,
+  "color": 0.8148,
+  "hash": 0.625,
+  "ssim": null
+ },
+ "groups": {
+  "unique": {
+   "score": null,
+   "detected": 6,
+   "total": 6
+  },
+  "common": {
+   "score": 0.7042,
+   "detected": 2,
+   "total": 2
+  }
+ },
+ "features": [
+  {
+   "name": "中中·蓝·小块",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": false,
+   "note": "自动分割配对",
+   "a": {
+    "detected": true,
+    "score": 0.923,
+    "box": [
+     333.0,
+     400.0,
+     101.0,
+     174.0
+    ],
+    "area_ratio": 0.0095
+   },
+   "b": {
+    "detected": true,
+    "score": 0.916,
+    "box": [
+     0.0,
+     329.0,
+     274.0,
+     281.0
+    ],
+    "area_ratio": 0.0376
+   },
+   "metrics": {
+    "cos": 0.5555,
+    "patch": 0.9212,
+    "color": 0.56,
+    "shape": null,
+    "ssim": null,
+    "hash": 0.5469,
+    "stability": {
+     "mean": 0.5496,
+     "std": 0.0175,
+     "samples": [
+      0.5258,
+      0.5555,
+      0.5673
+     ]
+    }
+   },
+   "composite": 0.647,
+   "status": "partial",
+   "auto": true,
+   "one_side": null,
+   "color": {
+    "a": {
+     "hex": "#474a76",
+     "rgb": [
+      71,
+      74,
+      118
+     ],
+     "name": "蓝",
+     "share": 0.442
+    },
+    "b": {
+     "hex": "#4d7ba5",
+     "rgb": [
+      77,
+      123,
+      165
+     ],
+     "name": "蓝",
+     "share": 0.197
+    },
+    "delta_e": 19.8
+   }
+  },
+  {
+   "name": "中右·蓝·小块",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": false,
+   "note": "自动分割配对",
+   "a": {
+    "detected": true,
+    "score": 0.935,
+    "box": [
+     709.0,
+     376.0,
+     61.0,
+     99.0
+    ],
+    "area_ratio": 0.0062
+   },
+   "b": {
+    "detected": true,
+    "score": 0.878,
+    "box": [
+     0.0,
+     394.0,
+     42.0,
+     80.0
+    ],
+    "area_ratio": 0.0043
+   },
+   "metrics": {
+    "cos": 0.6955,
+    "patch": 0.8741,
+    "color": 0.9756,
+    "shape": null,
+    "ssim": null,
+    "hash": 0.625,
+    "stability": {
+     "mean": 0.6859,
+     "std": 0.007,
+     "samples": [
+      0.679,
+      0.6955,
+      0.6832
+     ]
+    }
+   },
+   "composite": 0.7891,
+   "status": "match",
+   "auto": true,
+   "one_side": null,
+   "color": {
+    "a": {
+     "hex": "#4e7097",
+     "rgb": [
+      78,
+      112,
+      151
+     ],
+     "name": "蓝",
+     "share": 0.255
+    },
+    "b": {
+     "hex": "#496f96",
+     "rgb": [
+      73,
+      111,
+      150
+     ],
+     "name": "蓝",
+     "share": 0.256
+    },
+    "delta_e": 1.1
+   }
+  },
+  {
+   "name": "下左·蓝·小块（仅左图）",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": true,
+   "note": "单侧独有",
+   "a": {
+    "detected": true,
+    "score": 0.998,
+    "box": [
+     135.0,
+     489.0,
+     159.0,
+     159.0
+    ],
+    "area_ratio": 0.0297
+   },
+   "b": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "one_side",
+   "auto": true,
+   "one_side": "a",
+   "color": {
+    "a": {
+     "hex": "#5a66a7",
+     "rgb": [
+      90,
+      102,
+      167
+     ],
+     "name": "蓝",
+     "share": 0.511
+    },
+    "b": null,
+    "delta_e": null
+   }
+  },
+  {
+   "name": "上右·蓝·小块（仅左图）",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": true,
+   "note": "单侧独有",
+   "a": {
+    "detected": true,
+    "score": 0.902,
+    "box": [
+     473.0,
+     106.0,
+     191.0,
+     160.0
+    ],
+    "area_ratio": 0.0273
+   },
+   "b": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "one_side",
+   "auto": true,
+   "one_side": "a",
+   "color": {
+    "a": {
+     "hex": "#4b568d",
+     "rgb": [
+      75,
+      86,
+      141
+     ],
+     "name": "蓝",
+     "share": 0.146
+    },
+    "b": null,
+    "delta_e": null
+   }
+  },
+  {
+   "name": "上右·浅蓝·小块（仅左图）",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": true,
+   "note": "单侧独有",
+   "a": {
+    "detected": true,
+    "score": 0.871,
+    "box": [
+     706.0,
+     5.0,
+     64.0,
+     227.0
+    ],
+    "area_ratio": 0.0131
+   },
+   "b": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "one_side",
+   "auto": true,
+   "one_side": "a",
+   "color": {
+    "a": {
+     "hex": "#abbada",
+     "rgb": [
+      171,
+      186,
+      218
+     ],
+     "name": "浅蓝",
+     "share": 0.256
+    },
+    "b": null,
+    "delta_e": null
+   }
+  },
+  {
+   "name": "上右·浅蓝·中块（仅右图）",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": true,
+   "note": "单侧独有",
+   "a": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "b": {
+    "detected": true,
+    "score": 0.869,
+    "box": [
+     347.0,
+     68.0,
+     306.0,
+     195.0
+    ],
+    "area_ratio": 0.0724
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "one_side",
+   "auto": true,
+   "one_side": "b",
+   "color": {
+    "a": null,
+    "b": {
+     "hex": "#adcff0",
+     "rgb": [
+      173,
+      207,
+      240
+     ],
+     "name": "浅蓝",
+     "share": 0.368
+    },
+    "delta_e": null
+   }
+  },
+  {
+   "name": "上左·白色·中块（仅右图）",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": true,
+   "note": "单侧独有",
+   "a": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "b": {
+    "detected": true,
+    "score": 0.918,
+    "box": [
+     0.0,
+     133.0,
+     306.0,
+     261.0
+    ],
+    "area_ratio": 0.065
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "one_side",
+   "auto": true,
+   "one_side": "b",
+   "color": {
+    "a": null,
+    "b": {
+     "hex": "#fbf1e7",
+     "rgb": [
+      251,
+      241,
+      231
+     ],
+     "name": "白色",
+     "share": 0.891
+    },
+    "delta_e": null
+   }
+  },
+  {
+   "name": "下左·浅蓝·中块（仅右图）",
+   "prompt": "auto-segment",
+   "weight": 1.0,
+   "unique": true,
+   "note": "单侧独有",
+   "a": {
+    "detected": false,
+    "score": 0.0,
+    "box": null,
+    "area_ratio": 0
+   },
+   "b": {
+    "detected": true,
+    "score": 0.84,
+    "box": [
+     2.0,
+     622.0,
+     198.0,
+     174.0
+    ],
+    "area_ratio": 0.0615
+   },
+   "metrics": null,
+   "composite": 0.0,
+   "status": "one_side",
+   "auto": true,
+   "one_side": "b",
+   "color": {
+    "a": null,
+    "b": {
+     "hex": "#90b5e4",
+     "rgb": [
+      144,
+      181,
+      228
+     ],
+     "name": "浅蓝",
+     "share": 0.102
+    },
+    "delta_e": null
+   }
+  }
+ ],
+ "meta": {
+  "device": "cuda",
+  "segmenter": "sam",
+  "segmenter_note": null,
+  "embedder": "facebook/dinov2-base",
+  "elapsed_ms": 11859,
+  "candidates": 1,
+  "mode": "scan",
+  "struct_metric": false
+ }
+}

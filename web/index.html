@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CharCompare · 角色部件比对</title>
+<link rel="stylesheet" href="/static/style.css?v=20261229w">
+<script>
+  (function () {
+    var t = localStorage.getItem("cc.theme") || "auto";
+    var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = t === "auto" ? (dark ? "dark" : "light") : t;
+    document.documentElement.dataset.accent = localStorage.getItem("cc.accent") || "violet";
+  })();
+</script>
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <div class="brand">
+      <div class="logo">◎</div>
+      <div>
+        <h1>CharCompare</h1>
+        <small>角色专属特征相似度分析 · 本地推理</small>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <div class="status" id="status"><span class="dot off"></span><span>连接中…</span></div>
+    <div class="appearance">
+      <button class="icon-btn" id="btnAppearance" title="外观设置">◐</button>
+      <div class="popover" id="appearancePop">
+        <div class="pop-title">主题</div>
+        <div class="seg" id="themeSeg">
+          <button data-theme="auto" class="on">跟随系统</button>
+          <button data-theme="dark">深色</button>
+          <button data-theme="light">浅色</button>
+        </div>
+        <div class="pop-title">配色</div>
+        <div class="swatches" id="accents">
+          <button data-accent="violet" class="on" style="--c1:#7c5cff;--c2:#22d3ee" title="紫青"></button>
+          <button data-accent="ocean" style="--c1:#2563eb;--c2:#38bdf8" title="深海蓝"></button>
+          <button data-accent="emerald" style="--c1:#10b981;--c2:#a3e635" title="翠绿"></button>
+          <button data-accent="amber" style="--c1:#f59e0b;--c2:#fb7185" title="琥珀"></button>
+          <button data-accent="rose" style="--c1:#f43f5e;--c2:#c084fc" title="玫紫"></button>
+          <button data-accent="mono" style="--c1:#64748b;--c2:#cbd5e1" title="石墨"></button>
+        </div>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button data-view="compare" class="active">比对</button>
+      <button data-view="library">部件库</button>
+      <button data-view="calib">校准</button>
+      <button data-view="history">历史</button>
+    </nav>
+  </header>
+
+  <!-- ============ 比对 ============ -->
+  <main class="view active" id="view-compare">
+    <div class="card">
+      <div class="section-head">
+        <div>
+          <h2>上传两张角色图</h2>
+          <p class="sub">拖拽、点击或直接 Ctrl+V 粘贴；取专属部件做局部比对，而不是整张图糊一个分数。</p>
+        </div>
+        <div class="spacer"></div>
+        <button class="btn ghost small" id="btnSwap">⇄ 交换</button>
+      </div>
+
+      <div class="upload-grid">
+        <div class="drop" id="dropA" data-side="a">
+          <input type="file" id="fileA" accept="image/*" hidden>
+          <div class="empty">
+            <div class="ico">🖼</div>
+            <b>图 A</b>
+            <span>点击 / 拖入 / 粘贴</span>
+          </div>
+          <div class="tag" style="display:none">图 A</div>
+          <button class="clear" style="display:none">×</button>
+          <div class="meta" style="display:none"><span class="dim"></span><span class="fname"></span></div>
+        </div>
+        <div class="drop" id="dropB" data-side="b">
+          <input type="file" id="fileB" accept="image/*" hidden>
+          <div class="empty">
+            <div class="ico">🧩</div>
+            <b>图 B</b>
+            <span>点击 / 拖入 / 粘贴</span>
+          </div>
+          <div class="tag" style="display:none">图 B</div>
+          <button class="clear" style="display:none">×</button>
+          <div class="meta" style="display:none"><span class="dim"></span><span class="fname"></span></div>
+        </div>
+      </div>
+
+      <div style="margin-top:20px">
+        <div class="section-head" style="margin-bottom:10px">
+          <div class="seg" id="modeSeg">
+            <button data-mode="scan" class="on">无词扫描</button>
+            <button data-mode="auto">通用词库</button>
+            <button data-mode="custom">自定义清单</button>
+          </div>
+          <div class="spacer"></div>
+          <span class="pill" id="chipSummary">0 项</span>
+          <button class="btn ghost small" id="btnToLibrary">编辑清单</button>
+        </div>
+        <div class="chips" id="chips"></div>
+        <p class="sub" id="scanHint" style="margin:2px 0 0">
+          不给词库也不给清单：把两张整图一起交给本地视觉模型，让它分别列出图上能看到的元素
+          （头发、头饰、衣服、图案、配饰、鞋、尾巴……每条带几个英文同义检测词）；
+          同一问题问几遍，再拿这些词让 GroundingDINO 到两张图里各自框出来——两张图都框到、框得大小合理才算一项计分，
+          框太大（框住整个人）、框太小（几十像素）、两边差太多、或跟别的元素框到同一处的都不计入，并在卡片上写明原因。
+          检测到的部件逐项打分，口径与自定义清单完全一致，清单可以一键存成自己的再改。
+          结果页里也能直接改名称/检测词、取消勾选不要的项，再只按修订清单重跑定位和打分（不再问模型）。
+        </p>
+        <p class="sub" id="autoHint" style="display:none;margin:2px 0 0">
+          不用手写清单：从内置通用词库（发型、耳、尾、翼、领结、宝石、徽章、围裙、裙、袖口、手套、袜、鞋、帽、发饰、纹样等 24 类）
+          自动找出两张图都存在的部件，按检出置信与匹配度筛出最多 10 项，再逐项比对。
+        </p>
+      </div>
+
+      <div class="analyze-bar">
+        <button class="btn primary" id="btnAnalyze" disabled>开始比对</button>
+        <div class="hint" id="hint">需要两张图才能开始</div>
+      </div>
+      <div class="progress" id="progress" style="display:none"><i id="progressBar"></i></div>
+    </div>
+
+    <div id="result"></div>
+  </main>
+
+  <!-- ============ 部件库 ============ -->
+  <main class="view" id="view-library">
+    <div class="card">
+      <div class="section-head">
+        <div>
+          <h2>部件清单</h2>
+          <p class="sub">名称给人看，提示词给检测器看（英文更稳）。权重建议：独有标识 2–3，通用元素 0.5–1。</p>
+        </div>
+        <div class="spacer"></div>
+        <button class="btn small" id="btnAddFeature">+ 新增部件</button>
+        <button class="btn primary small" id="btnSaveFeatures">保存</button>
+      </div>
+      <div class="frow" style="font-size:11px;color:var(--muted);border:0;padding-bottom:2px">
+        <span>名称</span><span>检测提示词（英文）</span><span>权重</span><span>类型</span><span>阈值</span><span></span>
+      </div>
+      <div id="featureRows"></div>
+      <p class="note">提示词越具体越准：写 “whale pattern on apron” 比写 “pattern” 好。阈值调低能提高召回，但会带来更多错框；建议先用默认值跑一轮再微调。</p>
+    </div>
+  </main>
+
+  <!-- ============ 校准 ============ -->
+  <main class="view" id="view-calib">
+    <div class="card">
+      <div class="section-head">
+        <div>
+          <h2>指标偏好</h2>
+          <p class="sub">决定总相似度里算哪些项。改完立刻作用于下一次比对，历史结果按当时的开关复现。</p>
+        </div>
+      </div>
+      <label class="switch-row" id="structRow">
+        <input type="checkbox" id="chkStruct">
+        <span class="switch-ui"></span>
+        <span class="switch-text">
+          <b>启用结构 SSIM（像素对齐那一项）</b>
+          <em>默认关闭。SSIM 要求像素位置基本对齐，姿势、朝向一换就掉分。形状 IoU 已经拆出来常开（它比的是外形，跟姿势无关）。只在比截图、临摹、改色这类姿态基本一致的图时打开。</em>
+        </span>
+      </label>
+      <p class="note" id="structState">当前：已关闭（推荐二次元立绘）</p>
+
+      <label class="switch-row" id="tightRow" style="margin-top:10px">
+        <input type="checkbox" id="chkTight">
+        <span class="switch-ui"></span>
+        <span class="switch-text">
+          <b>框内精细收窄（SAM，每次比对多 8～15 秒）</b>
+          <em>检测框把旁边的裙摆、水花一起框进来时，形状、配色、向量都会被旁物拖低（实测同一条尾巴：21% 的大框里 cos 0.44，收到只剩尾巴后 0.65、形状 0.39→0.55）。只有框占比超过 12% 才触发；SAM 已固定随机种子，同一组图数字可复现。默认开启，嫌慢可以关。</em>
+        </span>
+      </label>
+      <p class="note" id="tightState">当前：已开启（框占比 >12% 才收窄）</p>
+    </div>
+
+    <div class="card">
+      <div class="section-head">
+        <div>
+          <h2>校准集</h2>
+          <p class="sub">给跑过的结果打标签，用你自己的样本确定阈值，而不是凭感觉定 0.7。</p>
+        </div>
+        <div class="spacer"></div>
+        <button class="btn small" id="btnRefreshCalib">刷新</button>
+      </div>
+      <div class="kpis" id="calibKpis"></div>
+      <div id="calibBody" style="margin-top:18px"></div>
+      <p class="note">阈值建议使用 Youden J（TPR − FPR）最大化点。样本少于 5 个正例 / 5 个负例时不给建议，避免过拟合。</p>
+    </div>
+  </main>
+
+  <!-- ============ 历史 ============ -->
+  <main class="view" id="view-history">
+    <div class="card">
+      <div class="section-head">
+        <div>
+          <h2>历史记录</h2>
+          <p class="sub">保存在本地 data/results，点击可重新打开完整报告。</p>
+        </div>
+        <div class="spacer"></div>
+        <button class="btn small" id="btnRefreshHistory">刷新</button>
+      </div>
+      <div class="history" id="historyGrid"></div>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/static/app.js?v=20261229w"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
