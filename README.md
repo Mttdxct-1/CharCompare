@@ -27,7 +27,7 @@
 
 1. **Python**：3.10 ~ 3.12，建议 3.11。Windows 下执行：
    ```bat
-   git clone <本仓库地址> CharCompare
+   git clone https://github.com/Mttdxct-1/CharCompare.git CharCompare
    cd CharCompare
    python -m venv .venv
    .venv\Scripts\python.exe -m pip install -U pip
